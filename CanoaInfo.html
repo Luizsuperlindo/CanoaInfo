@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CanoaInfo - Montagem e Manutenção de Computadores</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d0d0d;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #000, #3a0057);
+      padding: 25px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      color: #bb86fc;
+      font-weight: bold;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #bb86fc;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #bb86fc;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px #3a0057;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 18px #bb86fc;
+    }
+
+    .card h3 {
+      color: #bb86fc;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.95rem;
+      color: #aaa;
+    }
+
+    .contact {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      display: inline-block;
+      box-shadow: 0 0 12px #3a0057;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+
+    .highlight {
+      color: #bb86fc;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CanoaInfo</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Quem Somos</h2>
+    <p>Na <span class="highlight">CanoaInfo</span>, oferecemos soluções completas em montagem, manutenção e otimização de computadores. 
+       Nosso compromisso é entregar qualidade, segurança e desempenho em cada serviço, sempre com atendimento personalizado.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Montagem de PCs</h3>
+        <p>Montagem profissional e organizada do seu computador, garantindo melhor performance e durabilidade.</p>
+      </div>
+      <div class="card">
+        <h3>Upgrades</h3>
+        <p>Instalação de novos componentes para elevar o desempenho do seu setup, seja para jogos ou trabalho.</p>
+      </div>
+      <div class="card">
+        <h3>Limpeza Completa</h3>
+        <p>Higienização interna e externa, removendo poeira e evitando superaquecimento e falhas no sistema.</p>
+      </div>
+      <div class="card">
+        <h3>Formatação e Otimização</h3>
+        <p>Reinstalação do sistema operacional com configurações ajustadas para máxima eficiência.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Fale conosco e solicite um orçamento sem compromisso.</p>
+    <div class="contact">
+      <p>📱 WhatsApp: <span class="highlight">11 96668-9658</span></p>
+      <p>✉️ E-mail: <span class="highlight">luizligorio11@gmail</span></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CanoaInfo - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
